@@ -48,7 +48,3 @@ Visit `http://localhost:3000`
 
 ---
 
-## 📹 Submission Deliverables Checklist
-- [x] **Codebase**: Fully self-contained, responsive, and deployable to GitHub Pages.
-- [ ] **GitHub Repository Link**: Push this directory to your GitHub account.
-- [ ] **Demo Video Recording**: 60-90 second walkthrough video uploaded to Google Drive with **"Anyone with the link can view"** enabled.
